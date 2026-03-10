@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/raw/*.txt
+data/raw/*.zip
+data/processed/
+data/features/
+data/cache/
+outputs/
+*.pkl
+*.joblib
+.ipynb_checkpoints/
+.azure/
+*.log
+mlruns/
+.DS_Store
